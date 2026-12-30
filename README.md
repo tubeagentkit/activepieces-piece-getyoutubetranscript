@@ -4,6 +4,8 @@ Release pipeline for [`@tubeagentkit/piece-getyoutubetranscript`](https://www.np
 
 The piece's source lives in our fork of the Activepieces monorepo: [tubeagentkit/activepieces](https://github.com/tubeagentkit/activepieces/tree/add-getyoutubetranscript/packages/pieces/community/getyoutubetranscript). This repo only builds and publishes it, so the fork does not need GitHub Actions.
 
+Setup guide with examples: [YouTube transcripts in Activepieces](https://getyoutubetranscript.com/integrations/activepieces).
+
 ## Install the piece
 
 In Activepieces, go to **Settings > My Pieces > Install Piece** and enter `@tubeagentkit/piece-getyoutubetranscript`.
